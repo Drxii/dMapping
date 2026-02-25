@@ -1,0 +1,109 @@
+:root {
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --text: #1c2630;
+  --accent: #005b96;
+  --accent-hover: #003f68;
+  --border: #d5dde5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header,
+.site-footer {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  border-bottom: 0;
+  margin-top: 2rem;
+  padding: 1rem 0;
+}
+
+.brand {
+  font-weight: 700;
+  margin: 0;
+  padding: 1rem 0 0.25rem;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0 0 1rem;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.nav-list a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.hero,
+.page-content,
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.hero,
+.page-content {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.card {
+  padding: 1rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+}
